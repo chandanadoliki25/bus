@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Bus Pass Application</title>
+</head>
+
+<body>
+    <!-- Main Application Box -->
+    <div style="width:900px; margin:auto; border:3px solid black; padding:25px;">
+
+        <!-- Telangana Logo -->
+        <div align="center">
+            <img src="https://cdn.vectorstock.com/i/500p/69/01/bus-logo-template-modern-travel-vector-54796901.jpg"
+                alt="Telangana Logo" style="width:120px; height:120px;">
+        </div>
+
+        <!-- Heading -->
+        <h2 align="center">TELANGANA STATE ROAD TRANSPORT CORPORATION</h2>
+        <h3 align="center">GENERAL BUS PASS APPLICATION</h3>
+
+        <!-- Entire form -->
+        <form action="./index1.html" method="get">
+
+            <!-- Applicant Details -->
+            <fieldset>
+                <legend>Applicant Details</legend>
+                <table width="100%">
+                    <tr>
+                        <td style="width:50%; vertical-align:top;">
+                            Name*: <input type="text" maxlength="20"><br><br>
+                            Father’s / Guardian’s Name*: <input type="text"><br><br>
+                            Date of Birth*: <input type="date"><br><br>
+                            Gender*: <input type="radio" name="gender" value="Male"> Male
+                            <input type="radio" name="gender" value="Female"> Female<br><br>
+                            Aadhaar No*: <input type="text" maxlength="12"><br><br>
+                            Email ID: <input type="email"><br><br>
+                        </td>
+                        <td style="width:50%; vertical-align:top;">
+                            Age As On: Years <input type="text" size="3">
+                            Months <input type="text" size="3">
+                            Days <input type="text" size="3"><br><br>
+                            WhatsApp No*: <input type="tel"><br><br>
+                            Upload Photo*: <input type="file" accept="image/*"><br><br>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <!-- Residential Address -->
+            <fieldset>
+                <legend>Residential Address Details</legend>
+                <table border="0" width="100%" cellpadding="8">
+                    <tr>
+                        <td>Address*:</td>
+                        <td colspan="3"><textarea rows="3" cols="60"></textarea></td>
+                    </tr>
+                    <tr>
+                        <td>Mandal*:</td>
+                        <td>
+                            <select>
+                                <option value="">Select</option>
+                                <option value="Hyderabad">Hyderabad</option>
+                                <option value="Siddipet">Siddipet</option>
+                                <option value="Karimnagar">Karimnagar</option>
+                            </select>
+                        </td>
+                        <td>Pincode*:</td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td>District*:</td>
+                        <td>
+                            <select>
+                                <option value="">Select</option>
+                                <option value="Hyderabad">Hyderabad</option>
+                                <option value="Siddipet">Siddipet</option>
+                                <option value="Karimnagar">Karimnagar</option>
+                            </select>
+                        </td>
+                        <td>Village*:</td>
+                        <td>
+                            <select>
+                                <option value="">Select</option>
+                                <option value="Hyderabad">Hyderabad</option>
+                                <option value="Siddipet">Siddipet</option>
+                                <option value="Karimnagar">Karimnagar</option>
+                            </select>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <!-- Pass Type -->
+            <fieldset>
+                <legend>Pass Type Details</legend>
+                City*:
+                <select>
+                    <option value="">Select</option>
+                    <option value="Hyderabad">Hyderabad</option>
+                    <option value="Siddipet">Siddipet</option>
+                    <option value="Karimnagar">Karimnagar</option>
+                </select><br><br>
+                Pass Type*:
+                <select>
+                    <option value="">Select</option>
+                    <option value="General">General</option>
+                    <option value="Student">Student</option>
+                    <option value="Monthly">Monthly</option>
+                </select><br><br>
+            </fieldset>
+
+            <!-- Payment & Collection -->
+            <fieldset>
+                <legend>Mode of Payment & Pass Collection</legend>
+                Payment Mode*:
+                <select>
+                    <option value="">Select Payment Mode</option>
+                    <option value="Online">Online</option>
+                    <option value="Offline">Offline</option>
+                </select><br><br>
+                Pass Delivery Mode*:
+                <select>
+                    <option value="">Select Delivery Mode</option>
+                    <option value="Counter">Counter</option>
+                    <option value="Courier">Courier</option>
+                </select><br><br>
+                Collection Center*:
+                <select>
+                    <option value="">Select</option>
+                    <option value="Center 1">Center 1</option>
+                    <option value="Center 2">Center 2</option>
+                </select><br><br>
+            </fieldset>
+
+            <!-- Verification -->
+            <fieldset>
+                <legend>Verification</legend>
+                <div style="text-align:center;">
+                    <img src="https://i.sstatic.net/EQAWO.png" alt="Captcha"
+                        style="width:120px; height:40px; transform:rotate(5deg);"><br><br>
+                    Enter Captcha*: <input type="text"><br><br>
+                </div>
+            </fieldset>
+
+            <!-- Submit Button -->
+            <div align="center">
+                <input type="submit" value="Submit"
+                    style="background-color:pink; padding:10px 20px; border:none; font-size:16px;">
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
